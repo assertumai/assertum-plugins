@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openai.com/schemas/codex/plugin.json",
+  "name": "assertum",
+  "version": "0.1.0",
+  "description": "Create, record, run, and maintain Assertum UI and backend tests using the Assertum CLI and Studio MCP server.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "extensions": {
+    "com.openai": {
+      "auth": {
+        "type": "none"
+      }
+    }
+  }
+}

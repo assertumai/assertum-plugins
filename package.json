@@ -1,0 +1,61 @@
+{
+  "name": "@assertum/plugins",
+  "version": "0.1.0",
+  "description": "Official Assertum plugins for Claude Code, Codex, Pi, Cursor, OpenCode, and Antigravity — bundling CLI and MCP skills, slash commands, rules, and Studio MCP configuration.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "homepage": "https://assertum.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/assertumai/assertum-plugins.git"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "assertum",
+    "claude-plugin",
+    "codex-plugin",
+    "cursor-plugin",
+    "opencode",
+    "antigravity",
+    "ui-testing",
+    "mobile-testing",
+    "mcp"
+  ],
+  "bin": {
+    "assertum-plugins": "./scripts/install.mjs"
+  },
+  "files": [
+    "skills",
+    "commands",
+    "rules",
+    "assets",
+    "opencode",
+    "scripts/install.mjs",
+    ".mcp.json",
+    "mcp_config.json",
+    "plugin.json",
+    ".claude-plugin",
+    ".codex-plugin",
+    ".cursor-plugin",
+    ".agents",
+    "README.md"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ],
+    "prompts": [
+      "./commands/*.md"
+    ]
+  },
+  "scripts": {
+    "sync": "node scripts/sync-skills.mjs",
+    "sync:check": "node scripts/sync-skills.mjs --check",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

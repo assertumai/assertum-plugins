@@ -1,0 +1,4 @@
+interface:
+  display_name: "Assertum UI Tests"
+  short_description: "Guide writing UI tests"
+  default_prompt: "Use $assertum-ui-tests to create a UI test with the Assertum MCP tools only."

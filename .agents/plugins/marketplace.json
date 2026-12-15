@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openai.com/schemas/codex/marketplace.json",
+  "name": "assertum-plugins",
+  "owner": {
+    "name": "Assertum"
+  },
+  "plugins": [
+    {
+      "name": "assertum",
+      "source": "./",
+      "description": "Create, record, run, and maintain Assertum UI and backend tests using the Assertum CLI and Studio MCP server."
+    }
+  ]
+}

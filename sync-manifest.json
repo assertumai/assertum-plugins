@@ -1,0 +1,26 @@
+{
+  "skills": [
+    {
+      "name": "assertum-cli",
+      "source": "genatest-studio/assertum-cli/src/main/resources/skills/assertum"
+    },
+    {
+      "name": "assertum-ui-tests",
+      "source": "genatest-studio/skills/assertum"
+    },
+    {
+      "name": "assertum-adding-test-tags",
+      "source": ".agents/skills/adding-test-tags"
+    },
+    {
+      "name": "assertum-naming-backend-test-steps",
+      "source": ".agents/skills/naming-backend-test-steps"
+    }
+  ],
+  "assets": [
+    {
+      "target": "assets/logo.svg",
+      "source": "documentation/assertum-docs/static/img/logo.svg"
+    }
+  ]
+}

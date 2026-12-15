@@ -1,0 +1,17 @@
+{
+  "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
+  "name": "assertum",
+  "displayName": "Assertum",
+  "description": "Create, record, run, and maintain Assertum UI and backend tests using the Assertum CLI and Studio MCP server.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Assertum",
+    "url": "https://assertum.ai"
+  },
+  "publisher": "assertumai",
+  "license": "Apache-2.0",
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "rules": "./rules/",
+  "mcpServers": "./.mcp.json"
+}

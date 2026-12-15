@@ -1,0 +1,16 @@
+{
+  "name": "assertum-plugins",
+  "owner": {
+    "name": "Assertum"
+  },
+  "metadata": {
+    "description": "Official Assertum plugins for Cursor."
+  },
+  "plugins": [
+    {
+      "name": "assertum",
+      "source": ".",
+      "description": "Create, record, run, and maintain Assertum UI and backend tests using the Assertum CLI and Studio MCP server."
+    }
+  ]
+}

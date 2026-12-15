@@ -1,0 +1,25 @@
+{
+  "name": "assertum",
+  "displayName": "Assertum",
+  "version": "0.1.0",
+  "description": "Create, record, run, and maintain Assertum UI and backend tests using the Assertum CLI and Studio MCP server.",
+  "author": {
+    "name": "Assertum",
+    "url": "https://assertum.ai"
+  },
+  "homepage": "https://assertum.ai",
+  "repository": "https://github.com/assertumai/assertum-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "assertum",
+    "ui-testing",
+    "mobile-testing",
+    "android",
+    "ios",
+    "ultron",
+    "mcp"
+  ],
+  "skills": "./skills",
+  "commands": "./commands",
+  "mcpServers": "./.mcp.json"
+}

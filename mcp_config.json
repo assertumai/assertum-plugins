@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "assertum-studio": {
+      "serverUrl": "http://127.0.0.1:7171/mcp"
+    }
+  }
+}
