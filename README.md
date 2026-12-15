@@ -37,8 +37,8 @@ One repository ships a single canonical set of skills, slash commands, rules, an
 
 ### OpenAI Codex
 ```bash
-codex plugin marketplace add assertumai/assertum-plugins
-codex plugin install assertum@assertum-plugins
+codex plugin marketplace add https://github.com/assertumai/assertum-plugins
+codex plugin add assertum@assertum-plugins
 ```
 *(Or point to a local checkout: `codex plugin marketplace add ./assertum-plugins`.)*
 
@@ -101,4 +101,13 @@ npm run sync:check
 ```bash
 npm run validate
 npm test
+```
+
+### Docker E2E Installation Test
+
+Verify live installation from GitHub across Claude Code, Codex, Pi, OpenCode, Antigravity, and `.agents/skills` in a clean container:
+
+```bash
+docker build -t assertum-plugins-e2e tests/e2e-docker
+docker run --rm assertum-plugins-e2e
 ```

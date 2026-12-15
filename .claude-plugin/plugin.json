@@ -8,6 +8,7 @@
     "url": "https://assertum.ai"
   },
   "homepage": "https://assertum.ai",
+  "privacyPolicyUrl": "https://assertum.ai/legal/privacy",
   "repository": "https://github.com/assertumai/assertum-plugins",
   "license": "Apache-2.0",
   "keywords": [
